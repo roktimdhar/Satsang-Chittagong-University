@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>মে ২০২৬ - পঞ্জিকা</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1a1a2e;
+    --accent: #c0392b;
+    --header-bg: #2c2c2c;
+    --subheader-bg: #4a4a4a;
+    --row-even: #f7f7f7;
+    --row-odd: #ffffff;
+    --border: #cccccc;
+    --text: #222222;
+    --highlight: #fff3cd;
+    --highlight-border: #e6b800;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e8e8;
+    font-family: 'Noto Sans Bengali', sans-serif;
+    padding: 30px 16px;
+    color: var(--text);
+  }
+
+  .page-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    background: white;
+    border: 2px solid #aaa;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.18);
+  }
+
+  /* Top banner */
+  .top-banner {
+    background: var(--primary);
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 3px solid var(--accent);
+  }
+
+  .banner-section {
+    padding: 10px 16px;
+    text-align: center;
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-right: 2px solid rgba(255,255,255,0.2);
+  }
+
+  .banner-section:last-child { border-right: none; }
+
+  /* Table */
+  .table-container {
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.78rem;
+  }
+
+  /* Group headers row (ইংরেজি / ভোর সময় / সন্ধ্যা সময় / বাংলা) */
+  tr.group-header th {
+    background: var(--header-bg);
+    color: white;
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 8px 10px;
+    text-align: center;
+    border: 1px solid #555;
+    font-family: 'Noto Serif Bengali', serif;
+  }
+
+  tr.group-header th.group-label {
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+  }
+
+  /* Sub-headers row */
+  tr.sub-header th {
+    background: var(--subheader-bg);
+    color: #f0f0f0;
+    font-weight: 600;
+    font-size: 0.76rem;
+    padding: 7px 8px;
+    text-align: center;
+    border: 1px solid #666;
+    white-space: nowrap;
+  }
+
+  /* Body rows */
+  tbody tr:nth-child(odd)  td { background: var(--row-odd); }
+  tbody tr:nth-child(even) td { background: var(--row-even); }
+
+  tbody tr:hover td { background: #e8f4fd !important; }
+
+  tbody tr.special td {
+    background: var(--highlight) !important;
+    font-weight: 600;
+  }
+
+  tbody td {
+    padding: 6px 8px;
+    text-align: center;
+    border: 1px solid var(--border);
+    font-size: 0.76rem;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  td.col-tarikh {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--accent);
+    background: #fdf0ee !important;
+    min-width: 38px;
+  }
+
+  td.col-mas { font-weight: 600; color: #333; }
+  td.col-sal { color: #555; }
+  td.col-ghanta { font-weight: 700; color: #1a1a2e; }
+  td.col-minute { color: #333; }
+  td.col-bar { font-weight: 600; color: #2c5f2e; }
+  td.col-bibidh {
+    text-align: left;
+    padding-left: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    min-width: 180px;
+    white-space: normal;
+    font-size: 0.74rem;
+  }
+
+  /* Footer */
+  .page-footer {
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 0.82rem;
+    color: #666;
+    border-top: 2px solid #ccc;
+    font-style: italic;
+    background: #fafafa;
+  }
+
+  @media (max-width: 700px) {
+    table { font-size: 0.65rem; }
+    tbody td { padding: 4px 5px; }
+    tr.sub-header th { font-size: 0.65rem; padding: 5px 4px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-wrapper">
+  <div class="top-banner">
+    <div class="banner-section">ইংরেজি</div>
+    <div class="banner-section">বাংলা</div>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr class="group-header">
+          <th colspan="3" class="group-label">ইংরেজি</th>
+          <th colspan="2">ভোর সময়</th>
+          <th colspan="2">সন্ধ্যা সময়</th>
+          <th colspan="4" class="group-label">বাংলা</th>
+          <th></th>
+        </tr>
+        <tr class="sub-header">
+          <th>তারিখ</th>
+          <th>মাস</th>
+          <th>সাল</th>
+          <th>ঘন্টা</th>
+          <th>মিনিট</th>
+          <th>ঘন্টা</th>
+          <th>মিনিট</th>
+          <th>তারিখ</th>
+          <th>মাস</th>
+          <th>সাল</th>
+          <th>বার</th>
+          <th>বিবিধ</th>
+        </tr>
+      </thead>
+      <tbody id="mainBody"></tbody>
+    </table>
+  </div>
+
+  <div class="page-footer">Prepared by- Roktim Dhar</div>
+</div>
+
+<script>
+// [eng_date, eng_mas, eng_sal, bhor_ghanta, bhor_minute, sondha_ghanta, sondha_minute, ban_tarikh, ban_mas, ban_sal, bar, bibidh]
+const rows = [
+  ["১","মে","২০২৬","৫","৯","৬","২৯","১৭","বৈশাখ","১৪৩৩","শুক্র","গন্ধেশ্বরী পূজা (পূর্ণিমা)"],
+  ["২","মে","২০২৬","৫","৯","৬","২৯","১৮","বৈশাখ","১৪৩৩","শনি",""],
+  ["৩","মে","২০২৬","৫","৬","৬","৩০","১৯","বৈশাখ","১৪৩৩","রবি",""],
+  ["৪","মে","২০২৬","৫","৬","৬","৩০","২০","বৈশাখ","১৪৩৩","সোম",""],
+  ["৫","মে","২০২৬","৫","৫","৬","৩১","২১","বৈশাখ","১৪৩৩","মঙ্গল",""],
+  ["৬","মে","২০২৬","৫","৫","৬","৩১","২২","বৈশাখ","১৪৩৩","বুধ",""],
+  ["৭","মে","২০২৬","৫","৪","৬","৩১","২৩","বৈশাখ","১৪৩৩","বৃহস্পতি","পষ্ঠমী (দিবা ৭:২৭)"],
+  ["৮","মে","২০২৬","৫","৩","৬","৩২","২৪","বৈশাখ","১৪৩৩","শুক্র",""],
+  ["৯","মে","২০২৬","৫","৩","৬","৩২","২৫","বৈশাখ","১৪৩৩","শনি",""],
+  ["১০","মে","২০২৬","৫","২","৬","৩৩","২৬","বৈশাখ","১৪৩৩","রবি",""],
+  ["১১","মে","২০২৬","৫","২","৬","৩৩","২৭","বৈশাখ","১৪৩৩","সোম",""],
+  ["১২","মে","২০২৬","৫","১","৬","৩৪","২৮","বৈশাখ","১৪৩৩","মঙ্গল",""],
+  ["১৩","মে","২০২৬","৫","০","৬","৩৪","২৯","বৈশাখ","১৪৩৩","বুধ","একাদশী"],
+  ["১৪","মে","২০২৬","৫","০","৬","৩৫","৩০","বৈশাখ","১৪৩৩","বৃহস্পতি","৮:১৩ মধ্যে (দ্বাদশী-৮:১০)"],
+  ["১৫","মে","২০২৬","৪","৫৯","৬","৩৫","৩১","বৈশাখ","১৪৩৩","শুক্র",""],
+  ["১৬","মে","২০২৬","৪","৫৯","৬","৩৬","১","জৈষ্ঠ্য","১৪৩৩","শনি","অমাবস্যা"],
+  ["১৭","মে","২০২৬","৪","৫৮b","৬","৩৬","২","জৈষ্ঠ্য","১৪৩৩","রবি",""],
+  ["১৮","মে","২০২৬","৪","৫৮b","৬","৩৭","৩","জৈষ্ঠ্য","১৪৩৩","সোম",""],
+  ["১৯","মে","২০২৬","৪","৫৭","৬","৩৭","৪","জৈষ্ঠ্য","১৪৩৩","মঙ্গল",""],
+  ["২০","মে","২০২৬","৪","৫৭","৬","৩৮","৫","জৈষ্ঠ্য","১৪৩৩","বুধ",""],
+  ["২১","মে","২০২৬","৪","৫৬","৬","৩৯","৬","জৈষ্ঠ্য","১৪৩৩","বৃহস্পতি","পষ্ঠমী (দিবা ২:২৮)"],
+  ["২২","মে","২০২৬","৪","৫৬","৬","৩৯","৭","জৈষ্ঠ্য","১৪৩৩","শুক্র",""],
+  ["২৩","মে","২০২৬","৪","৫৫","৬","৪০","৮","জৈষ্ঠ্য","১৪৩৩","শনি",""],
+  ["২৪","মে","২০২৬","৪","৫৫","৬","৪০","৯","জৈষ্ঠ্য","১৪৩৩","রবি",""],
+  ["২৫","মে","২০২৬","৪","৫৫","৬","৪০","১০","জৈষ্ঠ্য","১৪৩৩","সোম",""],
+  ["২৬","মে","২০২৬","৪","৫৫","৬","৪১","১১","জৈষ্ঠ্য","১৪৩৩","মঙ্গল",""],
+  ["২৭","মে","২০২৬","৪","৫৫","৬","৪১","১২","জৈষ্ঠ্য","১৪৩৩","বুধ","একাদশী"],
+  ["২৮","মে","২০২৬","৪","৫৫","৬","৪২","১৩","জৈষ্ঠ্য","১৪৩৩","বৃহস্পতি","৯:১০মধ্যে (দ্বাদশী দি:৯:১০)"],
+  ["২৯","মে","২০২৬","৪","৫৫","৬","৪২","১৪","জৈষ্ঠ্য","১৪৩৩","শুক্র",""],
+  ["৩০","মে","২০২৬","৪","৫৫","৬","৪২","১৫","জৈষ্ঠ্য","১৪৩৩","শনি",""],
+  ["৩১","মে","২০২৬","৪","৫৪","৬","৪২","১৬","জৈষ্ঠ্য","১৪৩৩","রবি","পূর্ণিমা"],
+];
+
+const specialRows = ["১","৭","১৩","১৪","১৬","২১","২৭","২৮","৩১"];
+const tbody = document.getElementById('mainBody');
+
+rows.forEach(r => {
+  const tr = document.createElement('tr');
+  if (specialRows.includes(r[0]) && r[11]) tr.className = 'special';
+  tr.innerHTML = `
+    <td class="col-tarikh">${r[0]}</td>
+    <td class="col-mas">${r[1]}</td>
+    <td class="col-sal">${r[2]}</td>
+    <td class="col-ghanta">${r[3]}</td>
+    <td class="col-minute">${r[4]}</td>
+    <td class="col-ghanta">${r[5]}</td>
+    <td class="col-minute">${r[6]}</td>
+    <td class="col-tarikh">${r[7]}</td>
+    <td class="col-mas">${r[8]}</td>
+    <td class="col-sal">${r[9]}</td>
+    <td class="col-bar">${r[10]}</td>
+    <td class="col-bibidh">${r[11]}</td>
+  `;
+  tbody.appendChild(tr);
+});
+</script>
+</body>
+</html>
